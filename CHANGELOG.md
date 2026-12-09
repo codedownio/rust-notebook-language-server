@@ -1,5 +1,9 @@
 # Changelog for rust-notebook-language-server
 
+## 0.2.16.0
+
+* Treat .md, .typ and .tex documents as notebooks, like .ipynb
+
 ## 0.2.15.0
 
 * Rewrite the client's workspaceFolders to the shadow crate, as rootUri already is
